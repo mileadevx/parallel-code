@@ -57,7 +57,7 @@
     "node-pty": "^1.1.0",
     "qrcode": "^1.5.4",
     "shiki": "^4.0.2",
-    "solid-js": "^1.9.11",
+    "solid-js": "^1.9.20",
     "ws": "^8.21.0"
   },
   "devDependencies": {
